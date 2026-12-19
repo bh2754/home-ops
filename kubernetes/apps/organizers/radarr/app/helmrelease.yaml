@@ -42,8 +42,10 @@ spec:
         containers:
           app:
             image:
-              repository: ghcr.io/bh2754/radarr-develop
-              tag: 6.4.0.10523@sha256:0027f91f8bdc2d657b54f5dd43c920129596e7a73d10c2dfabb28fdecf0015c9
+              repository: ghcr.io/home-operations/radarr
+              tag: 7.1.1.11035@sha256:413f77b7d1620fab6cf6910f1872d86326d0f18bb6eef9c5c98cdbb497670a2c
+#              repository: ghcr.io/bh2754/radarr-develop
+#              tag: 6.4.0.10523@sha256:0027f91f8bdc2d657b54f5dd43c920129596e7a73d10c2dfabb28fdecf0015c9
             env:
               COMPlus_EnableDiagnostics: "0"
               RADARR__APP__INSTANCENAME: Radarr
