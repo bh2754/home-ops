@@ -51,6 +51,7 @@ spec:
                 sabnzbd.default.svc.cluster,
                 sabnzbd.default.svc.cluster.local,
                 sabnzbd.bharris.vip
+              SABNZBD__VERIFY_XFF_HEADER: "1"
             envFrom:
             - secretRef:
                 name: sabnzbd-secret
