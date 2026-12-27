@@ -12,4 +12,4 @@ resources:
   - ./sonarr/ks.yaml
   - ./prowlarr/ks.yaml
   - ./radarr/ks.yaml
-#  - ./whisparr/ks.yaml
+  - ./whisparr/ks.yaml
