@@ -59,7 +59,6 @@ spec:
               WHISPARR__AUTH__REQUIRED: DisabledForLocalAddresses
               WHISPARR__LOG__LEVEL: info
               WHISPARR__SERVER__PORT: &port 7878
-              S6_READ_ONLY_ROOT: 1
             probes:
               liveness:
                 enabled: true
