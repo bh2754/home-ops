@@ -109,8 +109,12 @@ spec:
         path: /volume1/Download
       run:
         type: emptyDir
+        globalMounts:
+          -path: /run
       name: tmp
         type: emptyDir
+        globalMounts:
+          -path: /tmp
 #    volumeMounts:
 #      name: run
 #        mountPath: /run
