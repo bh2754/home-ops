@@ -39,6 +39,7 @@ spec:
             fsGroup: 568
             fsGroupChangePolicy: OnRootMismatch
             seccompProfile: { type: RuntimeDefault }
+            allowPrivilegeEscalation: true
         containers:
           app:
             image:
