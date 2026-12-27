@@ -109,12 +109,10 @@ spec:
         path: /volume1/Download
       run:
         type: emptyDir
-        medium: Memory
       name: tmp
         type: emptyDir
-        medium: Memory
-    volumeMounts:
-      - name: run
-        mountPath: /run
-      - name: tmp
-        mountPath: /tmp
+#    volumeMounts:
+#      name: run
+#        mountPath: /run
+#      name: tmp
+#        mountPath: /tmp
