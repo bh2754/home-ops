@@ -33,12 +33,19 @@ spec:
           annotations:
             setGateway: "false"
           securityContext:
- #           runAsNonRoot: true
+            runAsNonRoot: true
             runAsUser: 568
             runAsGroup: 568
             fsGroup: 568
             fsGroupChangePolicy: OnRootMismatch
-#            seccompProfile: { type: RuntimeDefault }
+            seccompProfile: { type: RuntimeDefault }
+            capabilities:
+              drop: ["ALL"]
+              add:
+                - CHOWN
+                - SETUID
+                - SETGID
+                - DAC_OVERRIDE 
         containers:
           app:
             image:
@@ -73,12 +80,12 @@ spec:
               requests:
                 cpu: 20m
                 memory: 512M
-            securityContext:
-              allowPrivilegeEscalation: true
-              readOnlyRootFilesystem: false
-              capabilities:
-                drop:
-                  - ALL
+#            securityContext:
+#              allowPrivilegeEscalation: true
+#              readOnlyRootFilesystem: false
+#              capabilities:
+#                drop:
+#                  - ALL
 
     service:
       app:
