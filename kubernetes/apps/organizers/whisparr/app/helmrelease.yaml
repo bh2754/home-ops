@@ -107,5 +107,14 @@ spec:
         type: nfs
         server: 10.0.109.29
         path: /volume1/Download
-        globalMounts:
-          - path: /download
+      run:
+        type: emptyDir
+        medium: Memory
+      name: tmp
+        type: emptyDir
+        medium: Memory
+    volumeMounts:
+      - name: run
+        mountPath: /run
+      - name: tmp
+        mountPath: /tmp
