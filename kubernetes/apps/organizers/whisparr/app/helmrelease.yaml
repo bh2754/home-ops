@@ -58,6 +58,7 @@ spec:
               WHISPARR__AUTH__REQUIRED: DisabledForLocalAddresses
               WHISPARR__LOG__LEVEL: info
               WHISPARR__SERVER__PORT: &port 7878
+              S6_YES_I_WANT_A_WORLD_WRITABLE_RUN_BECAUSE_KUBERNETES: 1
             probes:
               liveness:
                 enabled: true
