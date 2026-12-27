@@ -110,11 +110,11 @@ spec:
       run:
         type: emptyDir
         globalMounts:
-          -path: /run
+          - path: /run
       name: tmp
         type: emptyDir
         globalMounts:
-          -path: /tmp
+          - path: /tmp
 #    volumeMounts:
 #      name: run
 #        mountPath: /run
