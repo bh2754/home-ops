@@ -26,7 +26,7 @@ spec:
 #      namespace: vpn
   values:
     controllers:
-      radarr:
+      whisparr:
         annotations:
           reloader.stakater.com/auto: "true"
         pod:
