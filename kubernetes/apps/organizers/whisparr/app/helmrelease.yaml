@@ -99,3 +99,10 @@ spec:
         type: nfs
         server: 10.0.109.29
         path: /volume1/Download
+      tmpfs:
+        type: emptyDir
+        globalMounts:
+          - path: /tmp
+            subPath: tmp
+          - path: /config/logs
+            subPath: logs
